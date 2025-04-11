@@ -1,0 +1,1 @@
+aqui se coloca imformacion sobre el proyecto en donde se hara o con que lenguaje e informacion del cliente o de lo que hacen
